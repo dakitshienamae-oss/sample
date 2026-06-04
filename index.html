@@ -1,0 +1,260 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Shiena Mae Portfolio</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+	<style>
+		/* Profile Image */
+		.profile-pic{
+			width:180px;
+			height:180px;
+			border-radius:50%;
+			object-fit:cover;
+			border:4px solid #fff;
+			margin-bottom:20px;
+		}
+
+		.cert-grid{
+			display:grid;
+			grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+			gap:20px;
+		}
+
+		.cert-card{
+			background:#fff;
+			padding:15px;
+			border-radius:10px;
+			box-shadow:0 5px 15px rgba(0,0,0,0.1);
+			text-align:center;
+		}
+
+		.cert-img{
+			width:100%;
+			height:200px;
+			object-fit:cover;
+			border-radius:8px;
+			cursor:pointer;
+		}
+
+		.contact-box{
+			display:flex;
+			flex-wrap:wrap;
+			justify-content:center;
+			gap:20px;
+		}
+
+		.contact-item{
+			background:#fff;
+			padding:15px;
+			border-radius:10px;
+			min-width:200px;
+			text-align:center;
+		}
+
+		.icon{
+			width:40px;
+			height:40px;
+		}
+
+		/* Popup */
+		#popup{
+			position:fixed;
+			top:0; left:0;
+			width:100%; height:100%;
+			background:rgba(0,0,0,0.8);
+			display:none;
+			justify-content:center;
+			align-items:center;
+			z-index:9999;
+		}
+
+		#popup-img{
+			max-width:90%;
+			max-height:90%;
+			border-radius:10px;
+		}
+	</style>
+</head>
+
+<body class="landing is-preload">
+
+<div id="page-wrapper">
+
+	<!-- HEADER -->
+	<header id="header" class="alt">
+		<h1><a href="#">Portfolio</a></h1>
+	</header>
+
+	<!-- HOME -->
+	<section id="banner">
+		<div class="inner">
+			<img src="images/ME.png" class="profile-pic">
+			<h2>SHIENA MAE D. DAKIT</h2>
+			<p>
+				It reflects my willingness to learn, improve my skills, and gain new knowledge that can help me grow personally and professionally.
+			</p>
+		</div>
+	</section>
+
+	<!-- ABOUT -->
+	<section id="one" class="wrapper style1 special">
+		<div class="inner">
+			<header class="major">
+				<h2>About Me</h2>
+			</header>
+
+			<div class="box alt">
+				<div class="row gtr-uniform">
+
+					<div class="col-6 col-12-medium">
+						<h3>Who am I?</h3>
+						<p>I am someone dedicated to studies, eager to learn new things, and always improving myself.</p>
+					</div>
+
+					<div class="col-6 col-12-medium">
+						<h3>What inspires me?</h3>
+						<p>I am inspired by my dreams and goals. I push myself through progress and discipline.</p>
+					</div>
+
+				</div>
+			</div>
+
+		</div>
+	</section>
+
+	<!-- CERTS 1 -->
+	<section id="two" class="wrapper alt style2">
+		<section class="spotlight">
+			<div class="content">
+				<h2>My Certificates</h2>
+
+				<div class="cert-grid">
+
+					<div class="cert-card">
+						<img src="images/CERT1.jpg" class="cert-img" onclick="openImg(this)">
+						<p>OJT Orientation at DNSC</p>
+					</div>
+
+					<div class="cert-card">
+						<img src="images/CERT2.jpg" class="cert-img" onclick="openImg(this)">
+						<p>486 hours OJT Completion</p>
+					</div>
+
+					<div class="cert-card">
+						<img src="images/CERT3.jpg" class="cert-img" onclick="openImg(this)">
+						<p>PESO Completion Certificate</p>
+					</div>
+
+				</div>
+			</div>
+		</section>
+	</section>
+
+	<!-- CERTS 2 -->
+	<section class="wrapper style3 special">
+		<div class="inner">
+
+			<h2>More Certificates</h2>
+
+			<div class="cert-grid">
+
+				<div class="cert-card">
+					<img src="images/CERT4.jpg" class="cert-img" onclick="openImg(this)">
+					<p>Startup Sundayag</p>
+				</div>
+
+				<div class="cert-card">
+					<img src="images/CERT5.jpg" class="cert-img" onclick="openImg(this)">
+					<p>Gcash Tree Planting</p>
+				</div>
+
+				<div class="cert-card">
+					<img src="images/CERT6.png" class="cert-img" onclick="openImg(this)">
+					<p>1st Place Best Poster</p>
+				</div>
+
+			</div>
+
+		</div>
+	</section>
+
+	<!-- CERT 3 -->
+	<section class="wrapper style1 special">
+		<div class="inner">
+
+			<h2>Final Certificate</h2>
+
+			<div class="cert-card">
+				<img src="images/CERT7.jpg" class="cert-img" onclick="openImg(this)">
+				<p>Capstone Project Deployment</p>
+			</div>
+
+		</div>
+	</section>
+
+	<!-- CONTACT -->
+	<section id="cta" class="wrapper style4">
+		<div class="inner">
+
+			<h2>Let’s Connect</h2>
+
+			<div class="contact-box">
+
+				<div class="contact-item">
+					<img src="images/ICON.png" class="icon">
+					<p>Email: shiena@example.com</p>
+				</div>
+
+				<div class="contact-item">
+					<img src="images/CP.jpg" class="icon">
+					<p>09090066851</p>
+				</div>
+
+				<div class="contact-item">
+					<img src="images/IG.png" class="icon">
+					<p>shiena_dano</p>
+				</div>
+
+			</div>
+
+		</div>
+	</section>
+
+	<!-- FOOTER -->
+	<footer id="footer">
+		<p>&copy; Shiena Mae Portfolio</p>
+	</footer>
+
+</div>
+
+<!-- POPUP -->
+<div id="popup" onclick="closeImg()">
+	<img id="popup-img">
+</div>
+
+<script>
+function openImg(img){
+	document.getElementById("popup").style.display = "flex";
+	document.getElementById("popup-img").src = img.src;
+}
+
+function closeImg(){
+	document.getElementById("popup").style.display = "none";
+}
+</script>
+
+<!-- SCRIPTS -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
